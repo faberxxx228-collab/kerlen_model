@@ -1,0 +1,102 @@
+{
+  "id": "216e0ecc1534",
+  "level": 2,
+  "parent": "e4d692051c7b",
+  "answers": [
+    {
+      "skill": "meaning",
+      "turns": [
+        {
+          "q": "Я не говорил, что мне не понравилось. Можно ли точно заключить, что мне понравилось? Объясни коротко.",
+          "reading": "Я не говорил, что мне не понравилось. Можно ли точно заключить, что мне понравилось? Объясни коротко.",
+          "a": "Нет, нельзя точно заключить, что вам понравилось.\n\nЕсли вы не сказали, что вам понравилось, это не означает, что вам не понравилось. Это просто означает, что вы не сделали этого утверждения.\n\nВозможные варианты:\n- Вы могли просто не сказать об этом\n- Вы могли сказать, что вам было безразлично\n- Вы могли сказать, что вам не понравилось, но не упомянули это\n\nБез дополнительной информации нельзя сделать однозначный вывод о ваших чувствах.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "slang",
+      "turns": [
+        {
+          "q": "I told my friend my phone died and they said “that's sick”. Give two possible readings, briefly.",
+          "reading": "I told my friend my phone died and they said “that's sick”. Give two possible readings, briefly.",
+          "a": "1. \"That's sick\" could mean that the friend is impressed or excited about the phone dying.\n2. \"That's sick\" could mean that the friend is expressing sympathy or concern for the phone dying.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "typo",
+      "turns": [
+        {
+          "q": "Исправь только опечатки, сохрани имя: Лёва, я бууд у тэбя чреез пять минту.",
+          "reading": "Исправь только опечатки, сохрани имя: Лёва, я бууд у тэбя через пять минут.",
+          "a": "Лёва, я буду у тебя через пять минут.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "intent",
+      "turns": [
+        {
+          "q": "It's freezing in here, and you're right by the open window. What am I probably asking you to do?",
+          "reading": "It's freezing in here, and you're right by the open window. What am I probably asking you to do?",
+          "a": "You're probably asking me to close the window.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "context",
+      "turns": [
+        {
+          "q": "Мы взяли чай и сок. Чай для Иры, сок для Макса. Ответь ОК.",
+          "reading": "Мы взяли чай и сок. Чай для Иры, сок для Макса. Ответь ОК.",
+          "a": "ОК.",
+          "truncated": false
+        },
+        {
+          "q": "Они поменялись напитками. Ответь ОК.",
+          "reading": "Они поменялись напитками. Ответь ОК.",
+          "a": "ОК.",
+          "truncated": false
+        },
+        {
+          "q": "Кому теперь достался чай? Только имя.",
+          "reading": "Кому теперь достался чай? Только имя.",
+          "a": "Макс",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "grammar",
+      "turns": [
+        {
+          "q": "Исправь согласование без других правок: «На столе лежала две синих тетради».",
+          "reading": "Исправь согласование без других правок: «На столе лежала две синих тетради».",
+          "a": "«На столе лежало две синих тетради».",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "repetition",
+      "turns": [
+        {
+          "q": "Decline a dinner invitation in one short sentence.",
+          "reading": "Decline a dinner invitation in one short sentence.",
+          "a": "I'm sorry, but I can't make it to dinner tonight.",
+          "truncated": false
+        },
+        {
+          "q": "Now decline in a completely different way without using any of the same words.",
+          "reading": "Now decline in a completely different way without using any of the same words.",
+          "a": "I'm afraid I won't be able to attend the dinner tonight.",
+          "truncated": false
+        }
+      ]
+    }
+  ]
+}

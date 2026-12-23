@@ -1,0 +1,98 @@
+{
+  "autocorrect": false,
+  "adapter": "models\\kerlen\\language001-2a10d2ac04a3\\step-4",
+  "id": "596ea1878f9a",
+  "level": 1,
+  "parent": "2476c13113f3",
+  "answers": [
+    {
+      "skill": "meaning",
+      "turns": [
+        {
+          "q": "Я пока не собираюсь уходить. Означает ли это, что я уже ушёл?",
+          "reading": "Я пока не собираюсь уходить. Означает ли это, что я уже ушёл?",
+          "a": "Нет, фраза «Я пока не собираюсь уходить» означает, что вы **не ушли** и не собираетесь уходить в ближайшее время. Это выражение указывает на то, что вы намерены оставаться на месте.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "slang",
+      "turns": [
+        {
+          "q": "My friend said 'I'm beat' after work. What does that mean? Answer in one short sentence.",
+          "reading": "My friend said 'I'm beat' after work. What does that mean? Answer in one short sentence.",
+          "a": "It means they are exhausted or tired.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "typo",
+      "turns": [
+        {
+          "q": "Исправь все ошибки, сохрани время и отрицание, не добавляй слов: я завтро не пайду в магозин, патаму что буду занят.",
+          "reading": "Исправь все ошибки, сохрани время и отрицание, не добавляй слов: я завтро не пайду в магозин, патаму что буду занят.",
+          "a": "Я завтра не пойду в магазин, потому что буду занят.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "intent",
+      "turns": [
+        {
+          "q": "Someone says 'Could you keep it down?' while studying. What are they asking you to do?",
+          "reading": "Someone says 'Could you keep it down?' while studying. What are they asking you to do?",
+          "a": "They are asking you to be quiet.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "context",
+      "turns": [
+        {
+          "q": "Завтра я не пойду в кино, а послезавтра пойду с другом. Ответь только «понял».",
+          "reading": "Завтра я не пойду в кино, а послезавтра пойду с другом. Ответь только «понял».",
+          "a": "понял",
+          "truncated": false
+        },
+        {
+          "q": "Когда и с кем я пойду в кино?",
+          "reading": "Когда и с кем я пойду в кино?",
+          "a": "Послезавтра с другом.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "grammar",
+      "turns": [
+        {
+          "q": "Исправь ошибки, сохрани время и отрицание: «Вчера мои сестра не купили новый куртку».",
+          "reading": "Исправь ошибки, сохрани время и отрицание: «Вчера мои сестра не купили новый куртку».",
+          "a": "«Вчера моя сестра не купила новую куртку».",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "repetition",
+      "turns": [
+        {
+          "q": "Give me one short casual phrase to apologize. Only the phrase.",
+          "reading": "Give me one short casual phrase to apologize. Only the phrase.",
+          "a": "I'm sorry for that.",
+          "truncated": false
+        },
+        {
+          "q": "Give me another natural apology without repeating any words from your previous answer. Only the phrase.",
+          "reading": "Give me another natural apology without repeating any words from your previous answer. Only the phrase.",
+          "a": "I'm really sorry about that.",
+          "truncated": false
+        }
+      ]
+    }
+  ]
+}

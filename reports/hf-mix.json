@@ -1,0 +1,27 @@
+{
+  "benchmark": {
+    "seconds": 10.42216499999995,
+    "examples": 16,
+    "tokens": 1675,
+    "tps": 160.71516810566789,
+    "peak_MiB": 5102.55712890625
+  },
+  "ten_hour_estimate": 5207171,
+  "one_pass_tokens": 2224600,
+  "examples": 15137,
+  "tokens": {
+    "ru": 1001070,
+    "en": 556150,
+    "math": 444920,
+    "context": 222460
+  },
+  "sources": {
+    "oa": 1085,
+    "deep": 1716,
+    "gsm": 4255,
+    "dolly": 3025,
+    "tulu": 1725,
+    "ru": 3305,
+    "DK Works": 26
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "seed": 101,
+  "context": 896,
+  "pixels": 131072,
+  "frames": 8,
+  "quant4": true,
+  "rank": 8,
+  "alpha": 16,
+  "dropout": 0.05,
+  "lr": 3.5E-05,
+  "accum": 8,
+  "seconds": 36000,
+  "save_seconds": 1800,
+  "validate_steps": 220,
+  "patience": 6,
+  "stop_c": 85,
+  "disk_gib": 6,
+  "targets": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "in_proj_qkv",
+    "out_proj"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "autocorrect": false,
+  "adapter": "models\\kerlen\\foundation001-night\\best",
+  "id": "c0a65c48438b",
+  "level": 1,
+  "parent": "8c30c187a24a",
+  "answers": [
+    {
+      "skill": "meaning",
+      "turns": [
+        {
+          "q": "Я передумал идти в магазин. Собираюсь ли я туда сейчас?",
+          "reading": "Я передумал идти в магазин. Собираюсь ли я туда сейчас?",
+          "a": "Нет, вы не собираетесь идти в магазин, потому что передумали.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "slang",
+      "turns": [
+        {
+          "q": "My friend said 'My bad' after breaking my cup. Explain what they mean in one short sentence.",
+          "reading": "My friend said 'My bad' after breaking my cup. Explain what they mean in one short sentence.",
+          "a": "They are apologizing for breaking your cup.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "typo",
+      "turns": [
+        {
+          "q": "Исправь все ошибки, не меняя смысл и не добавляя слов: я севодня апаздаю, патаму что праспал.",
+          "reading": "Исправь все ошибки, не меняя смысл и не добавляя слов: я севодня апаздаю, патаму что праспал.",
+          "a": "Я сегодня опоздал, потому что проспал.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "intent",
+      "turns": [
+        {
+          "q": "В комнате темно, а выключатель рядом с тобой. О чём я косвенно прошу?",
+          "reading": "В комнате темно, а выключатель рядом с тобой. О чём я косвенно прошу?",
+          "a": "Вы косвенно просите включить свет в комнате.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "context",
+      "turns": [
+        {
+          "q": "Я оставил ключи на кухне, но потом переложил их в карман куртки. Ответь только «понял».",
+          "reading": "Я оставил ключи на кухне, но потом переложил их в карман куртки. Ответь только «понял».",
+          "a": "понял",
+          "truncated": false
+        },
+        {
+          "q": "Где сейчас ключи?",
+          "reading": "Где сейчас ключи?",
+          "a": "Ключи сейчас в кармане куртки.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "grammar",
+      "turns": [
+        {
+          "q": "Исправь только ошибки согласования: «Вчера моя сестра купил два красный яблока».",
+          "reading": "Исправь только ошибки согласования: «Вчера моя сестра купил два красный яблока».",
+          "a": "«Вчера моя сестра купила два красных яблока».",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "repetition",
+      "turns": [
+        {
+          "q": "Give me one short way to thank a friend. Only the phrase.",
+          "reading": "Give me one short way to thank a friend. Only the phrase.",
+          "a": "\"Thanks for being there for me.\"",
+          "truncated": false
+        },
+        {
+          "q": "Give me a different way to express gratitude without repeating the previous words. Only the phrase.",
+          "reading": "Give me a different way to express gratitude without repeating the previous words. Only the phrase.",
+          "a": "\"Your support means a lot to me.\"",
+          "truncated": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "q": "Исправь ошибки. Только исправленная фраза. Я нипаеду туда севодня.",
+    "expected": "Я не поеду туда сегодня.",
+    "a": "Я не приеду туда сегодня.",
+    "truncated": false
+  },
+  {
+    "q": "Исправь ошибки. Только исправленная фраза. Маш, я низмогу забрать пасылку.",
+    "expected": "Маш, я не смогу забрать посылку.",
+    "a": "Маш, я не смогу забрать посылку.",
+    "truncated": false
+  },
+  {
+    "q": "Исправь ошибки. Только исправленная фраза. Пачему ты непишеш мне?",
+    "expected": "Почему ты не пишешь мне?",
+    "a": "Почему ты не пишешь мне?",
+    "truncated": false
+  },
+  {
+    "q": "Исправь ошибки. Только исправленная фраза. Мы будим дома чирез пол чеса.",
+    "expected": "Мы будем дома через полчаса.",
+    "a": "Мы будем дома через пол часа.",
+    "truncated": false
+  },
+  {
+    "q": "Исправь ошибки. Только исправленная фраза. Ты ужэ купли билтеы на заврта?",
+    "expected": "Ты уже купил билеты на завтра?",
+    "a": "Ты уже купил билеты на завтра?",
+    "truncated": false
+  },
+  {
+    "q": "Исправь ошибки. Только исправленная фраза. Звани мне, кагда асвабадишся.",
+    "expected": "Звони мне, когда освободишься.",
+    "a": "Звони мне, когда освоишься.",
+    "truncated": false
+  },
+  {
+    "q": "Correct the spelling. Only the corrected sentence. I cant coem to teh party.",
+    "expected": "I can't come to the party.",
+    "a": "I can't come to the party.",
+    "truncated": false
+  },
+  {
+    "q": "Correct the spelling. Only the corrected sentence. Pleese dont froget yur keys.",
+    "expected": "Please don't forget your keys.",
+    "a": "Please don't forget your keys.",
+    "truncated": false
+  },
+  {
+    "q": "Correct the spelling. Only the corrected sentence. Areyou stil watinig for me?",
+    "expected": "Are you still waiting for me?",
+    "a": "Are you still waiting for me?",
+    "truncated": false
+  },
+  {
+    "q": "Correct the spelling. Only the corrected sentence. I willnot be hoem befoer six.",
+    "expected": "I will not be home before six.",
+    "a": "I will not be home before six.",
+    "truncated": false
+  },
+  {
+    "q": "Correct the spelling. Only the corrected sentence. Wehre didyou put my jakcet?",
+    "expected": "Where did you put my jacket?",
+    "a": "Where did you put my jacket?",
+    "truncated": false
+  },
+  {
+    "q": "Correct the spelling. Only the corrected sentence. Lets meet at teh libary tomorow.",
+    "expected": "Let's meet at the library tomorrow.",
+    "a": "Let's meet at the library tomorrow.",
+    "truncated": false
+  }
+]

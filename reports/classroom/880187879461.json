@@ -1,0 +1,98 @@
+{
+  "autocorrect": false,
+  "adapter": "models\\kerlen\\foundation001-night\\best",
+  "id": "880187879461",
+  "level": 1,
+  "parent": "5558cc3af64b",
+  "answers": [
+    {
+      "skill": "meaning",
+      "turns": [
+        {
+          "q": "Я не против встретиться, но сегодня не получится. Означает ли это, что я вообще не хочу встречаться? Ответь одним предложением.",
+          "reading": "Я не против встретиться, но сегодня не получится. Означает ли это, что я вообще не хочу встречаться? Ответь одним предложением.",
+          "a": "Нет, это не означает, что вы вообще не хотите встречаться, просто сегодня у вас нет возможности.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "slang",
+      "turns": [
+        {
+          "q": "My friend said 'Fair enough' after hearing my explanation. What does that mean? Answer in one short sentence.",
+          "reading": "My friend said 'Fair enough' after hearing my explanation. What does that mean? Answer in one short sentence.",
+          "a": "It means that your friend agrees with your explanation or finds it reasonable.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "typo",
+      "turns": [
+        {
+          "q": "Исправь только ошибки, сохрани время, отрицание и все исходные слова: я вчира не атветил, но севодня абизательно напешу.",
+          "reading": "Исправь только ошибки, сохрани время, отрицание и все исходные слова: я вчира не атветил, но севодня абизательно напешу.",
+          "a": "Я вчера не ответил, но сегодня обязательно напишу.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "intent",
+      "turns": [
+        {
+          "q": "Друг говорит: «Давно мы с тобой никуда не выбирались». Какое желание он может выражать косвенно? Ответь кратко.",
+          "reading": "Друг говорит: «Давно мы с тобой никуда не выбирались». Какое желание он может выражать косвенно? Ответь кратко.",
+          "a": "Он может выражать желание больше времени проводить вместе, путешествовать или просто проводить время в компании друг друга.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "context",
+      "turns": [
+        {
+          "q": "В субботу я хотел встретиться с Машей, но перенёс встречу с ней на воскресенье. В субботу встречаюсь с Димой. Ответь только «понял».",
+          "reading": "В субботу я хотел встретиться с Машей, но перенёс встречу с ней на воскресенье. В субботу встречаюсь с Димой. Ответь только «понял».",
+          "a": "понял",
+          "truncated": false
+        },
+        {
+          "q": "С кем я встречаюсь в субботу и когда увижу Машу?",
+          "reading": "С кем я встречаюсь в субботу и когда увижу Машу?",
+          "a": "В субботу вы встречаетесь с Димой, а Машу увидите в воскресенье.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "grammar",
+      "turns": [
+        {
+          "q": "Исправь только грамматические ошибки, сохрани смысл и время: «Завтра мои младшая сестра не будут покупать новые платье».",
+          "reading": "Исправь только грамматические ошибки, сохрани смысл и время: «Завтра мои младшая сестра не будут покупать новые платье».",
+          "a": "«Завтра моя младшая сестра не будет покупать новое платье».",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "repetition",
+      "turns": [
+        {
+          "q": "Give me one casual phrase to congratulate a friend. Only the phrase.",
+          "reading": "Give me one casual phrase to congratulate a friend. Only the phrase.",
+          "a": "\"Hey, congrats on the big win!\"",
+          "truncated": false
+        },
+        {
+          "q": "Express the same congratulations naturally using completely different words. Do not repeat any word from your previous answer. Only the phrase.",
+          "reading": "Express the same congratulations naturally using completely different words. Do not repeat any word from your previous answer. Only the phrase.",
+          "a": "\"Awesome news, I'm so happy for you!\"",
+          "truncated": false
+        }
+      ]
+    }
+  ]
+}

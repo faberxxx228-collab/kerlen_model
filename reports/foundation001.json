@@ -1,0 +1,90 @@
+{
+  "pid": 37656,
+  "config": {
+    "seed": 101,
+    "context": 896,
+    "pixels": 131072,
+    "frames": 8,
+    "quant4": true,
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "lr": 3.5e-05,
+    "accum": 8,
+    "seconds": 36000,
+    "save_seconds": 1800,
+    "validate_steps": 220,
+    "patience": 6,
+    "stop_c": 85,
+    "disk_gib": 6,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "in_proj_qkv",
+      "out_proj"
+    ]
+  },
+  "step": 81,
+  "checks": [],
+  "mix": {
+    "benchmark": {
+      "seconds": 10.42216499999995,
+      "examples": 16,
+      "tokens": 1675,
+      "tps": 160.71516810566789,
+      "peak_MiB": 5102.55712890625
+    },
+    "ten_hour_estimate": 5207171,
+    "one_pass_tokens": 2224600,
+    "examples": 15137,
+    "tokens": {
+      "ru": 1001070,
+      "en": 556150,
+      "math": 444920,
+      "context": 222460
+    },
+    "sources": {
+      "oa": 1085,
+      "deep": 1716,
+      "gsm": 4255,
+      "dolly": 3025,
+      "tulu": 1725,
+      "ru": 3305,
+      "DK Works": 26
+    }
+  },
+  "trained_tokens": {
+    "ru": 42792,
+    "en": 23831,
+    "math": 18869,
+    "context": 9471
+  },
+  "sizes": {
+    "test": 85,
+    "validation": 85,
+    "train": 15137
+  },
+  "baseline": {
+    "all": 1.2107973731621022,
+    "ru": 1.2368381487474678,
+    "en": 1.4943938024668035,
+    "math": 0.7753338257412501,
+    "context": 0.7768052093915594,
+    "evidence": 1.4044242008988346,
+    "video": 0.9519172251224518,
+    "image": 0.5828423180750438,
+    "identity": 4.807478850228446
+  },
+  "validation": 1.2107973731621022,
+  "best": 1.2107973731621022,
+  "best_step": 0,
+  "started": "2026-12-23 00:22:57",
+  "loss": 0.8322250915522424,
+  "epoch": 1,
+  "stop": "Ошибка контроля GPU",
+  "elapsed": 26972.063000000002,
+  "selected": "models\\kerlen\\foundation001-hf\\baseline",
+  "end": "2026-12-23 07:52:30"
+}

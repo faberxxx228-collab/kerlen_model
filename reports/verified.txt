@@ -1,0 +1,14 @@
+.gitattributes OK
+LICENSE OK
+README.md OK
+configuration.json OK
+config.json OK
+model.safetensors.index.json OK
+preprocessor_config.json OK
+merges.txt OK
+tokenizer_config.json OK
+video_preprocessor_config.json OK
+vocab.json OK
+tokenizer.json OK
+model.safetensors-00002-of-00002.safetensors OK
+model.safetensors-00001-of-00002.safetensors OK

@@ -1,0 +1,21 @@
+{
+  "context": 768,
+  "pixels": 131072,
+  "frames": 8,
+  "quant4": false,
+  "language": true,
+  "vision": true,
+  "projector": true,
+  "targets": [
+    "q_proj",
+    "v_proj"
+  ],
+  "rank": 8,
+  "alpha": 16,
+  "dropout": 0.05,
+  "checkpointing": true,
+  "accum": 2,
+  "lr": 0.0002,
+  "save_every": 1,
+  "seed": 42
+}

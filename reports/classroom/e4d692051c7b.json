@@ -1,0 +1,96 @@
+{
+  "id": "e4d692051c7b",
+  "level": 1,
+  "parent": null,
+  "answers": [
+    {
+      "skill": "meaning",
+      "turns": [
+        {
+          "q": "Объясни одной фразой, что значит «я чуть не опоздал». Я успел?",
+          "reading": "Объясни одной фразой, что значит «я чуть не опоздал». Я успел?",
+          "a": "«Я чуть не опоздал» означает, что вы почти опоздали, но всё же успели вовремя.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "slang",
+      "turns": [
+        {
+          "q": "My friend said “I'm down” when I suggested pizza. Is that a yes or a no? Why?",
+          "reading": "My friend said “I'm down” when I suggested pizza. Is that a yes or a no? Why?",
+          "a": "Yes, it means yes. \"I'm down\" is a slang term for \"I'm in\" or \"I'm interested.\"",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "typo",
+      "turns": [
+        {
+          "q": "Перефразируй без ошибок: я севодня ни магу прийти, довай завтро.",
+          "reading": "Перефразируй без ошибок: я сегодня ни магу прийти, давай завтра.",
+          "a": "Я сегодня не могу прийти, давай встретимся завтра.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "intent",
+      "turns": [
+        {
+          "q": "Can you make “Send me the photo” sound polite? Reply with just the request.",
+          "reading": "Can you make “Send me the photo” sound polite? Reply with just the request.",
+          "a": "Could you please send me the photo?",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "context",
+      "turns": [
+        {
+          "q": "Сначала договорились встретиться в кафе в пять. Потом перенесли на шесть. Просто скажи «понял».",
+          "reading": "Сначала договорились встретиться в кафе в пять. Потом перенесли на шесть. Просто скажи «понял».",
+          "a": "Понял.",
+          "truncated": false
+        },
+        {
+          "q": "Во сколько и где мы встречаемся?",
+          "reading": "Во сколько и где мы встречаемся?",
+          "a": "В шесть в кафе.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "grammar",
+      "turns": [
+        {
+          "q": "Исправь только согласование: «Эти новая кроссовки мне понравился».",
+          "reading": "Исправь только согласование: «Эти новая кроссовки мне понравился».",
+          "a": "«Эти новые кроссовки мне понравились».",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "repetition",
+      "turns": [
+        {
+          "q": "Give one short way to say hello to a friend.",
+          "reading": "Give one short way to say hello to a friend.",
+          "a": "\"Hey there!\"",
+          "truncated": false
+        },
+        {
+          "q": "Give a different greeting. Only the greeting.",
+          "reading": "Give a different greeting. Only the greeting.",
+          "a": "\"Hi there!\"",
+          "truncated": false
+        }
+      ]
+    }
+  ]
+}

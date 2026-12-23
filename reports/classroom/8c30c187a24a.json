@@ -1,0 +1,97 @@
+{
+  "autocorrect": false,
+  "id": "8c30c187a24a",
+  "level": 1,
+  "parent": "e4d692051c7b",
+  "answers": [
+    {
+      "skill": "meaning",
+      "turns": [
+        {
+          "q": "Я едва успел на автобус. Я уехал или остался на остановке?",
+          "reading": "Я едва успел на автобус. Я уехал или остался на остановке?",
+          "a": "Вы уехали на автобусе.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "slang",
+      "turns": [
+        {
+          "q": "My friend said 'No biggie' after I apologized. What does that mean?",
+          "reading": "My friend said 'No biggie' after I apologized. What does that mean?",
+          "a": "\"No biggie\" is a casual expression that means \"it's not a big deal\" or \"it's not a problem.\" When your friend said this after you apologized, they were likely trying to reassure you that the situation you apologized for was not a big deal and that they were not upset or bothered by it.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "typo",
+      "turns": [
+        {
+          "q": "Исправь ошибки, не добавляя новых слов: я щас ниприду, патом напешу.",
+          "reading": "Исправь ошибки, не добавляя новых слов: я щас ниприду, патом напешу.",
+          "a": "Я сейчас не придумал, патом напешу.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "intent",
+      "turns": [
+        {
+          "q": "Мне холодно, а окно открыто. О чём я могу просить, не говоря прямо?",
+          "reading": "Мне холодно, а окно открыто. О чём я могу просить, не говоря прямо?",
+          "a": "Вы можете попросить закрыть окно.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "context",
+      "turns": [
+        {
+          "q": "Купи молоко и хлеб. Хотя хлеб уже есть, его не надо. Ответь только «понял».",
+          "reading": "Купи молоко и хлеб. Хотя хлеб уже есть, его не надо. Ответь только «понял».",
+          "a": "понял",
+          "truncated": false
+        },
+        {
+          "q": "Что нужно купить?",
+          "reading": "Что нужно купить?",
+          "a": "Нужно купить только молоко.",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "grammar",
+      "turns": [
+        {
+          "q": "Исправь только согласование: «Моя друзья вчера пришёл домой».",
+          "reading": "Исправь только согласование: «Моя друзья вчера пришёл домой».",
+          "a": "«Мои друзья вчера пришли домой».",
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "skill": "repetition",
+      "turns": [
+        {
+          "q": "Give me one casual way to say goodbye.",
+          "reading": "Give me one casual way to say goodbye.",
+          "a": "Sure, here's a casual way to say goodbye: \"See you later!\"",
+          "truncated": false
+        },
+        {
+          "q": "Give me another goodbye using completely different words. Only the farewell.",
+          "reading": "Give me another goodbye using completely different words. Only the farewell.",
+          "a": "\"Take care!\"",
+          "truncated": false
+        }
+      ]
+    }
+  ]
+}
